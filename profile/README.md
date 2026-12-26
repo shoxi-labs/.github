@@ -8,7 +8,9 @@
 
 ### 📱 [TipkoFlip](https://shoxi-labs.github.io/tipkoflip/)
 
-<a href="https://shoxi-labs.github.io/tipkoflip/"><img src="https://shoxi-labs.github.io/og-tipkoflip.png" alt="TipkoFlip: ista poruka okrenuta prema vama i prema sugovorniku / the same message facing you and the other person" width="400"></a>
+<a href="https://shoxi-labs.github.io/tipkoflip/"><img src="https://raw.githubusercontent.com/shoxi-labs/.github/main/profile/tipkoflip-mobitel-hr.png" alt="TipkoFlip na mobitelu: poruka „Dobar dan! Ne čujem, možete li mi napisati?” okrenuta prema sugovorniku" width="180"></a>
+&nbsp;&nbsp;
+<a href="https://shoxi-labs.github.io/en/tipkoflip/"><img src="https://raw.githubusercontent.com/shoxi-labs/.github/main/profile/tipkoflip-mobitel-en.png" alt="TipkoFlip on a phone: the message “Hello! I can't hear, could you write it down?” facing the other person" width="180"></a>
 
 🇭🇷 Android aplikacija koja gluhim i nagluhim osobama olakšava razgovor licem u lice: napišete poruku, a ona se prikaže velikim slovima, okrenuta prema sugovorniku. Bez računa, bez interneta, bez oglasa.
 
