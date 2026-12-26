@@ -8,6 +8,8 @@
 
 ### 📱 [TipkoFlip](https://shoxi-labs.github.io/tipkoflip/)
 
+<a href="https://shoxi-labs.github.io/tipkoflip/"><img src="https://shoxi-labs.github.io/og-tipkoflip.png" alt="TipkoFlip: ista poruka okrenuta prema vama i prema sugovorniku / the same message facing you and the other person" width="400"></a>
+
 🇭🇷 Android aplikacija koja gluhim i nagluhim osobama olakšava razgovor licem u lice: napišete poruku, a ona se prikaže velikim slovima, okrenuta prema sugovorniku. Bez računa, bez interneta, bez oglasa.
 
 🇬🇧 An Android app that makes face-to-face conversation easier for deaf and hard of hearing people: type a message and it appears in large letters, facing the other person. No account, no internet, no ads. [More in English](https://shoxi-labs.github.io/en/tipkoflip/)
